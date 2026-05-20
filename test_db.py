@@ -1,6 +1,5 @@
 from sqlalchemy import create_engine
-
-DATABASE_URL = "postgresql://awisdomg:Luffy56@localhost/realestate"
+from config import DATABASE_URL
 
 engine = create_engine(DATABASE_URL)
 
