@@ -1,0 +1,1 @@
+DATABASE_URL = "postgresql://awisdomg:Luffy56@localhost/realestate"
